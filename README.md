@@ -16,7 +16,7 @@ I enjoy learning **data science**, analyzing datasets, building **machine learni
 * Python
 * C++
 * HTML, CSS (Basics)
-
+  
 ### 📊 Data Science & Machine Learning
 
 * Pandas, NumPy
@@ -32,6 +32,7 @@ I enjoy learning **data science**, analyzing datasets, building **machine learni
 * Neural Networks Basics
 * TensorFlow / Keras (Beginner)
 * CNN Fundamentals
+* FastAPI
 
 ### 🧠 DSA & Core CS
 
