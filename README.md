@@ -22,6 +22,7 @@ I enjoy learning **data science**, analyzing datasets, building **machine learni
 * Pandas, NumPy
 * Matplotlib, Seaborn
 * Scikit-learn
+* SQL
 * Data Cleaning & EDA
 * Feature Engineering
 * Supervised & Unsupervised ML
