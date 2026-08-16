@@ -192,7 +192,16 @@ Topics include:
 
 ## 📈 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdullah123-collab&show_icons=true&hide_border=true&rank_icon=github)
+# 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=abdullah123-collab&show_icons=true&hide_border=true&rank_icon=github" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullah123-collab&layout=compact&hide_border=true" height="180"/>
+</p>
+
+# 📈 GitHub Contributions
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=abdullah123-collab&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdullah123-collab&layout=compact&hide_border=true)
 
