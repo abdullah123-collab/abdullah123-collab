@@ -190,9 +190,7 @@ Topics include:
 
 ---
 
-## 📈 GitHub Activity
-
-### 📈 GitHub Contributions
+## 📈 GitHub Contributions
 
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="900"/>
